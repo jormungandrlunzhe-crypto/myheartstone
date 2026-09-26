@@ -1,0 +1,154 @@
+{
+  "Card_Inhand_Minion_Mage": {
+    "bundle": "essential_base_global-texture-0.unity3d",
+    "path_id": -8967661745507519894,
+    "bundle_sha256": "cbf29ec0cce371d20f9f4b097a0457b453ea42e3ba2ed5e268a51af3365bf1ed",
+    "output_sha256": "b5e6f0894a24d9122d5d500e6af4da766688ae44a1f5b8ddb682ac4382ee4753",
+    "width": 1024,
+    "height": 1024
+  },
+  "Card_InHand_Ability_N": {
+    "bundle": "essential_base_global-texture-0.unity3d",
+    "path_id": -7625849559457070875,
+    "bundle_sha256": "cbf29ec0cce371d20f9f4b097a0457b453ea42e3ba2ed5e268a51af3365bf1ed",
+    "output_sha256": "ffe4164996f52c77800ce15e8a7e2fe79b3fecef55d2c56e447c6f6749eac004",
+    "width": 512,
+    "height": 512
+  },
+  "Board_EndTurnButton": {
+    "bundle": "essential_base_global-texture-0.unity3d",
+    "path_id": -2803162062817682347,
+    "bundle_sha256": "cbf29ec0cce371d20f9f4b097a0457b453ea42e3ba2ed5e268a51af3365bf1ed",
+    "output_sha256": "dac9efaabc2607fda366ae39907134505caf5accb6d46e2e7d7880a167265bcf",
+    "width": 512,
+    "height": 512
+  },
+  "Jaina": {
+    "bundle": "essential_base_global-texture-0.unity3d",
+    "path_id": -3927962333993258977,
+    "bundle_sha256": "cbf29ec0cce371d20f9f4b097a0457b453ea42e3ba2ed5e268a51af3365bf1ed",
+    "output_sha256": "d72465e0d56d02a1813a5f7997c95223e4c45ccd6d3bca64a59c7f9337539e01",
+    "width": 512,
+    "height": 512
+  },
+  "LOOT_Logo_Shadow": {
+    "bundle": "initial_adventure_global-4bbced1c-texture-0.unity3d",
+    "path_id": -4321588671560761329,
+    "bundle_sha256": "1385a439deb0dc1533057f263450793e5da9f82cbd32a182babcbc11d2ddea2d",
+    "output_sha256": "0b7c09b26f8575756fc68228b7508922439c05538f922cdb03fdfbb2aec5e6d2",
+    "width": 1024,
+    "height": 1024
+  },
+  "WoodenSign_Parchment_LOOT_Maps": {
+    "bundle": "initial_adventure_global-4bbced1c-texture-0.unity3d",
+    "path_id": 1367280156213359910,
+    "bundle_sha256": "1385a439deb0dc1533057f263450793e5da9f82cbd32a182babcbc11d2ddea2d",
+    "output_sha256": "046c720bbc70d58216baa2f69df4fe1608b1c550111f0684c7ebaae2428d0f3b",
+    "width": 1024,
+    "height": 1024
+  },
+  "WoodenSign_Parchment_LOOT": {
+    "bundle": "initial_adventure_global-4bbced1c-texture-0.unity3d",
+    "path_id": 1901855078436698486,
+    "bundle_sha256": "1385a439deb0dc1533057f263450793e5da9f82cbd32a182babcbc11d2ddea2d",
+    "output_sha256": "bcfcf7caa0785176f05d76e751f0ded4df55323821494f6b348b64bc35bcf302",
+    "width": 1024,
+    "height": 1024
+  },
+  "LOOT_FrameArt": {
+    "bundle": "initial_adventure_qualityhigh_global-8411aad9-texture-0.unity3d",
+    "path_id": -5156044947757633549,
+    "bundle_sha256": "0b4d9e60401ae6937a4c447a16896f560250191a0bb0a641426470168aa36224",
+    "output_sha256": "55de5cd7b05da8a180b680f469acd29159957c5b132df5ea3d915e57efb40924",
+    "width": 1024,
+    "height": 1024
+  },
+  "AdventureTreasurePouch": {
+    "bundle": "initial_base_global-8411aad9-texture-0.unity3d",
+    "path_id": -106367734328006067,
+    "bundle_sha256": "7753a113220189c94c56642ef8ebc0af962ac41224430ce25cdcdfdc082f534b",
+    "output_sha256": "e7bfff46ab0d0317de9a0487c1ff87a8074826db435fbbe5edd6b10085c55faf",
+    "width": 1024,
+    "height": 1024
+  },
+  "AdventureDungeonCrawl_Paper": {
+    "bundle": "initial_base_global-8411aad9-texture-0.unity3d",
+    "path_id": 3564973457834513795,
+    "bundle_sha256": "7753a113220189c94c56642ef8ebc0af962ac41224430ce25cdcdfdc082f534b",
+    "output_sha256": "0c4d40b6e2a11562d643be053bc572f4c956e81d06da78e6e8aef647fee74f7a",
+    "width": 1024,
+    "height": 1024
+  },
+  "AdventureDungeonCrawl_main_spec": {
+    "bundle": "initial_base_global-8411aad9-texture-0.unity3d",
+    "path_id": 6166304036781818868,
+    "bundle_sha256": "7753a113220189c94c56642ef8ebc0af962ac41224430ce25cdcdfdc082f534b",
+    "output_sha256": "d3fda1ae1b0100351e14d55257fea9ff0230586f6c06c17d466424f25bd1b13f",
+    "width": 1024,
+    "height": 1024
+  },
+  "AdventureDungeonCrawl_VictoryDefeat": {
+    "bundle": "initial_base_global-8411aad9-texture-0.unity3d",
+    "path_id": 8802558451292009367,
+    "bundle_sha256": "7753a113220189c94c56642ef8ebc0af962ac41224430ce25cdcdfdc082f534b",
+    "output_sha256": "0d3ecb5e4c8a1fd0adc4cefa698996675fbdce0c8cf56f8840d590e3e6ab70a1",
+    "width": 1024,
+    "height": 1024
+  },
+  "Card_RewardTreasure_Glow": {
+    "bundle": "initial_base_global-8411aad9-texture-2.unity3d",
+    "path_id": 5276639648540021223,
+    "bundle_sha256": "f2ce1990e7fc77141d4ebc38b25efdfaec62cb9e75ccb109b6b281bb8c3f43f1",
+    "output_sha256": "00672e091c9ad239888d88785fea819c485b3166d1d5e6d49c7337c645b816fb",
+    "width": 512,
+    "height": 512
+  },
+  "Sideboard_ManaBar_Atlas_PC": {
+    "bundle": "initial_base_global-8411aad9-texture-31.unity3d",
+    "path_id": 7899556882793949914,
+    "bundle_sha256": "ea6e61afb9b26517fef6e57e615e85675cd865c5e64b91ae221638d8eff8cd88",
+    "output_sha256": "1f2d76591b1c996e019958d46efc885a29807965cbceb483a9cccd36a9318462",
+    "width": 1024,
+    "height": 1024
+  },
+  "LOOT_HeroTrays": {
+    "bundle": "initial_base_global-a847f752-texture-0.unity3d",
+    "path_id": -6623521851301504222,
+    "bundle_sha256": "f33f557546cf9a3c0d3aa23ee68bf686568ce45d8bd0b82a4b605d3db75bb796",
+    "output_sha256": "78ac377fc48d452a16f0bb44c166fe56ba1dc17ec42e45039b1670f3a30d88cd",
+    "width": 512,
+    "height": 512
+  },
+  "LOOT_HeroBackplateB": {
+    "bundle": "initial_base_global-a847f752-texture-0.unity3d",
+    "path_id": -843196258751763918,
+    "bundle_sha256": "f33f557546cf9a3c0d3aa23ee68bf686568ce45d8bd0b82a4b605d3db75bb796",
+    "output_sha256": "750cb84b0f47850f72340168798e3af8ab6549d36424df968f2cf73049140d7c",
+    "width": 256,
+    "height": 256
+  },
+  "LOOT_HeroBackplateA": {
+    "bundle": "initial_base_global-a847f752-texture-0.unity3d",
+    "path_id": 7334659094744737721,
+    "bundle_sha256": "f33f557546cf9a3c0d3aa23ee68bf686568ce45d8bd0b82a4b605d3db75bb796",
+    "output_sha256": "10874bd5d7d78cc0bf3f0a3d4b6b48b9ced36c905d088e944f654b9d3994bec0",
+    "width": 256,
+    "height": 256
+  },
+  "AdventureDungeonCrawl_main": {
+    "bundle": "initial_base_qualityhigh_global-8411aad9-texture-0.unity3d",
+    "path_id": -2172431043816856840,
+    "bundle_sha256": "9d0528b5e67c354b85acbc2eaa35a516dcd5f5b0ddd5765ed78a39231d11bd19",
+    "output_sha256": "8382cea5a5969df1a5829788dbe382e5546435bedf5c22cb1cb371e968965ab0",
+    "width": 1024,
+    "height": 1024
+  },
+  "AdventureDungeonCrawl_Graveyard": {
+    "bundle": "initial_base_qualityhigh_global-8411aad9-texture-0.unity3d",
+    "path_id": 602272775042963899,
+    "bundle_sha256": "9d0528b5e67c354b85acbc2eaa35a516dcd5f5b0ddd5765ed78a39231d11bd19",
+    "output_sha256": "4bcaa05fa724a9facb429979f496050a8e60777f16642c153dd7832013accdf1",
+    "width": 1024,
+    "height": 1024
+  }
+}
